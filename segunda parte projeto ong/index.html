@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projeto Um Amanhã</title>
+
+    <link rel="stylesheet" href="Org.css">
+
+    <!-- Leaflet -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <img src="imagens/logo.jpg" alt="Logo Projeto Um Amanhã">
+
+        <h1>Projeto Um Amanhã</h1>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#doacao">Doações</a>
+            <a href="#voluntario">Voluntário</a>
+            <a href="#mapa">Localização</a>
+        </nav>
+
+    </header>
+
+
+    <!-- INÍCIO -->
+    <section id="inicio">
+
+        <h2>Toda criança merece um amanhã!</h2>
+
+        <p>
+            Ajudamos crianças com câncer através de ações,
+            campanhas e apoio às famílias.
+        </p>
+
+    </section>
+
+
+    <!-- SOBRE -->
+    <section id="sobre">
+
+        <h2>Sobre Nós</h2>
+
+        <p>
+            O Projeto Um Amanhã é uma ONG fictícia criada
+            para apoiar crianças em tratamento contra o câncer.
+            Nosso objetivo é levar esperança e solidariedade.
+        </p>
+
+    </section>
+
+
+    <!-- GALERIA DE PROJETOS -->
+    <section id="projetos">
+
+        <h2>Nossos Projetos</h2>
+
+        <p>Conheça algumas das nossas ações e campanhas.</p>
+
+        <div class="galeria">
+
+            <div class="foto">
+
+                <img src="imagens/crianca1.jpg"
+                alt="Ação de apoio às crianças">
+
+                <h3>Momentos de Esperança</h3>
+
+            </div>
+
+            <div class="foto">
+
+                <img src="imagens/crianca2.jpg"
+                alt="Atividade recreativa">
+
+                <h3>Dia de Alegria</h3>
+
+            </div>
+
+            <div class="foto">
+
+                <img src="imagens/campanha.jpg"
+                alt="Campanha solidária">
+
+                <h3>Campanha Solidária</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALCULADORA DE DOAÇÃO -->
+    <section id="doacao">
+
+        <h2>Calculadora de Doações</h2>
+
+        <p>Digite o valor que deseja doar em reais:</p>
+
+        <input type="number" id="valor" placeholder="Ex: 50">
+
+        <select id="moeda">
+
+            <option value="USD">Dólar</option>
+            <option value="EUR">Euro</option>
+
+        </select>
+
+        <button onclick="converter()">
+            Converter
+        </button>
+
+        <p id="resultado"></p>
+
+    </section>
+
+
+    <!-- FORMULÁRIO DE VOLUNTÁRIO -->
+    <section id="voluntario">
+
+        <h2>Seja um Voluntário</h2>
+
+        <form id="formulario">
+
+            <input type="text" id="nome"
+            placeholder="Seu nome">
+
+            <input type="email" id="email"
+            placeholder="Seu e-mail">
+
+            <input type="text" id="cep"
+            placeholder="Seu CEP">
+
+            <button type="button" onclick="buscarCEP()">
+                Buscar endereço
+            </button>
+
+            <input type="text" id="endereco"
+            placeholder="Endereço" readonly>
+
+            <button type="submit">
+                Cadastrar
+            </button>
+
+        </form>
+
+        <p id="mensagem"></p>
+
+    </section>
+
+
+    <!-- MAPA -->
+    <section id="mapa">
+
+        <h2>Onde Estamos</h2>
+
+        <p>Conheça a localização ilustrativa do nosso projeto.</p>
+
+        <div id="mapa-ong"></div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>Projeto Um Amanhã - Toda criança merece um amanhã!</p>
+
+    </footer>
+
+
+    <!-- BIBLIOTECA DO MAPA -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
